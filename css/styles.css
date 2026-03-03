@@ -13,7 +13,7 @@ body {
 .nav {
     background-color: transparent;
     min-width: 1024px;
-    padding: var(--spacing-4) var(--spacing-2);
+    padding: var(--spacing-2) var(--spacing-4);
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -27,6 +27,11 @@ body {
     padding: 0;
 }
 
+.logo-menu img {
+    width: 80px;
+    height: auto;
+}
+
 .nav-links {
     display: flex;
     gap: var(--spacing-6);
@@ -37,10 +42,26 @@ body {
     color: var(--color-primary-900);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
-    transition: color 0.3s ease;
+    transition: color 0.2s ease-out;
 }
 
 .nav-links a:hover {
     color: var(--color-primary-400);
 }
 
+.contact-button {
+    background-color: transparent;
+    color: var(--color-primary-900);
+    padding: var(--spacing-1) var(--spacing-2);
+    border: 1px solid var(--color-primary-900);
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-body);
+    cursor: pointer;
+    transition: background-color 0.2s ease-out;
+}
+
+.contact-button:hover {
+    background-color: var(--color-primary-400);
+    color: var(--color-neutral-white);
+    border: none;
+}
