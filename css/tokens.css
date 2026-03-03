@@ -31,8 +31,8 @@
     --font-size-10: 72px;  /* 4.5rem */
 
     /* Font Families */
-    --font-body: 'Helvetica', sans-serif;
-    --font-heading: 'Avenir Next', sans-serif;
+    --font-body: "Inter", sans-serif;
+    --font-heading: "Montserrat", sans-serif;
     --font-caption: 'Teko', monospace;
 
     /* Mobile Sizes (Default - Mobile First) */
