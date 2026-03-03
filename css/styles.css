@@ -10,6 +10,14 @@ body {
     line-height: 1.5;
 }
 
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
 .nav {
     background-color: transparent;
     min-width: 1024px;
@@ -64,4 +72,27 @@ body {
     background-color: var(--color-primary-400);
     color: var(--color-neutral-white);
     border: none;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(0deg, rgba(230, 247, 253, 0.30) 0%, rgba(230, 247, 253, 0.30) 100%), url("../assets/images/hero-img.jpg");
+    background-size: cover;
+    background-position: center;
+    padding-left: var(--spacing-7);
+    padding-right: var(--spacing-7);
+    padding-top: var(--spacing-9);
+    padding-bottom: var(--spacing-5);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.hero-text {
+    color: var(--color-primary-900);
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h5-desktop);
+    font-weight: var(--font-weight-bold);
+    letter-spacing: .2em;
+    line-height: var(--line-height-tight);
 }
