@@ -94,14 +94,13 @@ main {
     justify-content: flex-end;
 }
 
-.hero-text {
+.hero-text h1 {
     color: var(--color-primary-900);
     font-family: var(--font-heading);
     font-size: var(--font-size-h5-desktop);
     font-weight: var(--font-weight-bold);
     letter-spacing: .2em;
     line-height: var(--line-height-tight);
-    max-width: 1024px;
 }
 
 
