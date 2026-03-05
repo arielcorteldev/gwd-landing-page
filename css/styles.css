@@ -4,6 +4,10 @@
     padding: 0;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: var(--font-body);
     background-color: var(--color-neutral-white);
@@ -69,6 +73,7 @@ header.scrolled {
     font-size: var(--font-size-body);
     cursor: pointer;
     transition: background-color 0.2s ease-out;
+    text-decoration: none;
 }
 
 .contact-button:hover {

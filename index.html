@@ -17,17 +17,19 @@
     <header class="header">
       <nav class="nav">
         <div class="logo-menu">
-          <img
-            src="assets/logos/company-logo4.png"
-            alt="GWD Construction Logo"
-          />
+          <a href="#hero"
+            ><img
+              src="assets/logos/company-logo4.png"
+              alt="GWD Construction Logo"
+          /></a>
+
           <div class="nav-links">
             <a href="#about-us">About Us</a>
             <a href="#services">Services</a>
             <a href="#projects">Projects</a>
           </div>
         </div>
-        <button class="contact-button">Contact Us</button>
+        <a href="#contact-us" class="contact-button">Contact Us</a>
       </nav>
     </header>
 
@@ -230,46 +232,38 @@
     </section>
 
     <section id="contact-us">
-        <div class="container">
-            <div class="contact-text">
-                <h3>LET'S BUILD TOGETHER</h3>
-                <p>Request a free quote or reach out with any questions</p>
-            </div>
-            <div class="contact-details">
-                <span>
-                    2972 Westheimer Rd. Santa Ana, Illinois 85486 
-                </span>
-                <span>
-                    (229) 555-0109
-                </span>
-                <span>
-                    info@gwdconstruction.com
-                </span>
-                <span>
-                    GWD Construction
-                </span>
-            </div>
+      <div class="container">
+        <div class="contact-text">
+          <h3>LET'S BUILD TOGETHER</h3>
+          <p>Request a free quote or reach out with any questions</p>
         </div>
+        <div class="contact-details">
+          <span> 2972 Westheimer Rd. Santa Ana, Illinois 85486 </span>
+          <span> (229) 555-0109 </span>
+          <span> info@gwdconstruction.com </span>
+          <span> GWD Construction </span>
+        </div>
+      </div>
     </section>
 
     <footer>
-        <img src="assets/logos/company-logo1.png" alt="GWD Construction Logo">
-        <div class="footer-text">
-            <p>Philippines</p>
-            <p>&copy; 2018 GWD Construction</p>
-            <p><a href="#">Privacy Policy</a></p>
-        </div>
+      <img src="assets/logos/company-logo1.png" alt="GWD Construction Logo" />
+      <div class="footer-text">
+        <p>Philippines</p>
+        <p>&copy; 2018 GWD Construction</p>
+        <p><a href="#">Privacy Policy</a></p>
+      </div>
     </footer>
   </body>
 
   <script>
-    const header = document.querySelector('header');
+    const header = document.querySelector("header");
 
-    window.addEventListener('scroll', () => {
+    window.addEventListener("scroll", () => {
       if (window.scrollY > window.innerHeight) {
-        header.classList.add('scrolled');
+        header.classList.add("scrolled");
       } else {
-        header.classList.remove('scrolled');
+        header.classList.remove("scrolled");
       }
     });
   </script>
