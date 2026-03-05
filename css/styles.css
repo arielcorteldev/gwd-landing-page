@@ -357,3 +357,59 @@ h3.active {
     color: var(--color-primary-950);
     max-width: 600px;
 }
+
+
+#contact-us {
+    padding: var(--spacing-9) var(--spacing-7);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+}
+
+#contact-us .container {
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    gap: var(--spacing-7);
+    max-width: 1024px;
+    margin: 0 auto;
+    justify-content: space-between;
+}
+
+.contact-text {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    gap: var(--spacing-4);
+    max-width: 400px;
+}
+
+.contact-text h3 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h4-desktop);
+    color: var(--color-primary-900);
+    letter-spacing: .2em;
+    line-height: var(--line-height-normal);
+}
+
+.contact-text p {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-primary-700);
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+    padding: 0;
+    max-width: 250px;
+}
+
+.contact-details span {
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-primary-900);
+}
