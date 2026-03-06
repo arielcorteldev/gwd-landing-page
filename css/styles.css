@@ -28,7 +28,7 @@ header.scrolled {
 
 .nav {
     background-color: transparent;
-    padding: var(--spacing-2) var(--spacing-4);
+    padding: var(--spacing-2) var(--spacing-7);
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -83,14 +83,14 @@ header.scrolled {
 }
 
 main {
-    max-width: 1024px;
+    max-width: 1440px;
     margin: 0 auto;
 }
 
 #hero {
     height: 100vh;
     width: 100%;
-    background: linear-gradient(0deg, rgba(230, 247, 253, 0.30) 0%, rgba(230, 247, 253, 0.30) 100%), url("../assets/images/hero-img.jpg");
+    background: linear-gradient(0deg, rgba(230, 247, 253, 0.30)), url("../assets/images/hero-img.jpg");
     background-size: cover;
     background-position: center;
     padding-left: var(--spacing-7);
@@ -109,6 +109,7 @@ main {
     font-weight: var(--font-weight-bold);
     letter-spacing: .2em;
     line-height: var(--line-height-tight);
+    width: 100%;
 }
 
 
@@ -117,6 +118,8 @@ main {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-5);
+    justify-content: center;
+
 }
 
 h2 {
@@ -142,7 +145,7 @@ h2 {
 }
 
 .about-heading img {
-    width: 250px;
+    width: 600px;
     height: 400px;
     object-fit: cover;
     background: linear-gradient(0deg, rgba(230, 247, 253, 0.20) 0%, rgba(230, 247, 253, 0.20) 100%), url("../assets/images/about-heading.jpg");
@@ -174,7 +177,6 @@ h2 {
 #services .container {
     display: flex;
     flex-direction: row;
-    gap: var(--spacing-0);
     justify-content: space-between;
     padding: 0;
 }
@@ -184,7 +186,6 @@ h2 {
     flex-direction: column;
     gap: var(--spacing-4);
     padding: 0;
-    max-width: 600px;
 }
 
 .services-titles h3 {
@@ -195,12 +196,16 @@ h2 {
     line-height: var(--line-height-normal);
 }
 
+.services-titles h3.active {
+    color: var(--color-primary-700);
+}
+
 .services-info {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-4);
     padding: 0;
-    max-width: 250px;
+    max-width: 400px;
 }
 
 #service-img {
@@ -260,6 +265,7 @@ h2 {
     height: 600px;
     object-fit: cover;
     background: linear-gradient(0deg, rgba(230, 247, 253, 0.20) 0%, rgba(230, 247, 253, 0.20) 100%), url("../assets/images/project-img.jpg");
+    box-shadow: var(--shadow-lg);
 }
 
 .project-info {
@@ -314,7 +320,7 @@ h2 {
 }
 
 .gallery-column img {
-    width: 500px;
+    width: 100%;
     height: auto;
     object-fit: cover;
 }
@@ -328,7 +334,7 @@ h2 {
 }
 
 .content-container {
-    max-width: 1024px;
+    max-width: 1440px;
     margin: 0 auto;
     padding: 0 var(--spacing-7);
     display: flex;
@@ -350,7 +356,7 @@ h2 {
     letter-spacing: .2em;
     line-height: var(--line-height-normal);
     white-space: nowrap;
-    text-shadow: var(--shadow-md);
+    text-shadow: var(--shadow-sm);
     margin-bottom: var(--spacing-7);
 }
 
@@ -372,6 +378,8 @@ h3.active {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-4);
+    max-width: 1440px;
+    margin: 0 auto;
 }
 
 #contact-us .container {
@@ -379,7 +387,7 @@ h3.active {
     flex-direction: row;
     padding: 0;
     gap: var(--spacing-7);
-    max-width: 1024px;
+    width: 100%;
     margin: 0 auto;
     justify-content: space-between;
 }
@@ -389,7 +397,7 @@ h3.active {
     flex-direction: column;
     padding: 0;
     gap: var(--spacing-4);
-    max-width: 400px;
+    max-width: 600px;
 }
 
 .contact-text h3 {
