@@ -31,9 +31,8 @@
     --font-size-10: 72px;  /* 4.5rem */
 
     /* Font Families */
-    --font-body: "Inter", sans-serif;
-    --font-heading: "Montserrat", sans-serif;
-    --font-caption: 'Teko', monospace;
+    --font-body: "Montserrat", sans-serif;
+    --font-heading: "Barlow Condensed", sans-serif;
 
     /* Mobile Sizes (Default - Mobile First) */
     --font-size-h1-mobile: var(--font-size-8);  /* 48px */
@@ -80,31 +79,41 @@
     /* Brand Colors */
 
     /* Primary */
-    --color-primary-950: #001118;
-    --color-primary-900: #003448;
-    --color-primary-800: #005778;
-    --color-primary-700: #00688F;
-    --color-primary-600: #008BBF;
-    --color-primary-500: #00AEEF;
-    --color-primary-400: #33BEF2;
-    --color-primary-300: #66CEF5;
-    --color-primary-200: #99DFF9;
-    --color-primary-100: #CCEFFC;
-    --color-primary-50: #E6F7FD;
+    --color-primary1-900: #000002;
+    --color-primary1-800: #02010E;
+    --color-primary1-700: #050520;
+    --color-primary1-600: #0C0C34;
+    --color-primary1-500: #151449;
+    --color-primary1-400: #3A406C;
+    --color-primary1-300: #666C90;
+    --color-primary1-200: #969BB5;
+    --color-primary1-100: #C9CCD9;
+
+    /* Secondary */
+    --color-primary2-900: #000B14;
+    --color-primary2-800: #002E42;
+    --color-primary2-700: #005578;
+    --color-primary2-600: #0080B1;
+    --color-primary2-500: #00AEEF;
+    --color-primary2-400: #5CBFF3;
+    --color-primary2-300: #8AD0F7;
+    --color-primary2-200: #B3E0FA;
+    --color-primary2-100: #D9F0FD;
 
     /* Neutrals */
-    --color-neutral-950: #040404;
-    --color-neutral-900: #080809;
-    --color-neutral-800: #101011;
-    --color-neutral-700: #18181A;
-    --color-neutral-600: #202022;
-    --color-neutral-500: #28282B;
-    --color-neutral-400: #535355;
-    --color-neutral-300: #7E7E80;
-    --color-neutral-200: #A9A9AA;
-    --color-neutral-100: #D4D4D5;
-    --color-neutral-50: #EAEAEA;
+    --color-neutral-950: #020618;
+    --color-neutral-900: #0F172B;
+    --color-neutral-800: #1D293D;
+    --color-neutral-700: #314158;
+    --color-neutral-600: #45556C;
+    --color-neutral-500: #62748E;
+    --color-neutral-400: #90A1B9;
+    --color-neutral-300: #CAD5E2;
+    --color-neutral-200: #E2E8F0;
+    --color-neutral-100: #F1F5F9;
+    --color-neutral-50: #F8FAFC;
     --color-neutral-white: #FFFFFF;
+    --color-neutral-black: #121312;
 
     /* Accents */
     --color-accent-red-950: #460809;
