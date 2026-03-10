@@ -79,26 +79,26 @@
     /* Brand Colors */
 
     /* Primary */
-    --color-primary1-900: #000002;
-    --color-primary1-800: #02010E;
-    --color-primary1-700: #050520;
-    --color-primary1-600: #0C0C34;
-    --color-primary1-500: #151449;
-    --color-primary1-400: #3A406C;
-    --color-primary1-300: #666C90;
-    --color-primary1-200: #969BB5;
-    --color-primary1-100: #C9CCD9;
+    --color-primary-900: #000002;
+    --color-primary-800: #02010E;
+    --color-primary-700: #050520;
+    --color-primary-600: #0C0C34;
+    --color-primary-500: #151449;
+    --color-primary-400: #3A406C;
+    --color-primary-300: #666C90;
+    --color-primary-200: #969BB5;
+    --color-primary-100: #C9CCD9;
 
     /* Secondary */
-    --color-primary2-900: #000B14;
-    --color-primary2-800: #002E42;
-    --color-primary2-700: #005578;
-    --color-primary2-600: #0080B1;
-    --color-primary2-500: #00AEEF;
-    --color-primary2-400: #5CBFF3;
-    --color-primary2-300: #8AD0F7;
-    --color-primary2-200: #B3E0FA;
-    --color-primary2-100: #D9F0FD;
+    --color-secondary-900: #000B14;
+    --color-secondary-800: #002E42;
+    --color-secondary-700: #005578;
+    --color-secondary-600: #0080B1;
+    --color-secondary-500: #00AEEF;
+    --color-secondary-400: #5CBFF3;
+    --color-secondary-300: #8AD0F7;
+    --color-secondary-200: #B3E0FA;
+    --color-secondary-100: #D9F0FD;
 
     /* Neutrals */
     --color-neutral-950: #020618;
