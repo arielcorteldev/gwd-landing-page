@@ -420,3 +420,72 @@ main {
     color: var(--color-primary-400);
 }
 
+/* Why Choose Us Section */
+
+#why-choose-us {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-9) 0;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(0deg, rgba(21, 20, 73, 0.50)), url("../assets/images/why-choose-us-img.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#why-choose-us .container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-5);
+    align-items: center;
+    width: 100%;
+    max-width: 1440px;
+    padding: 0 var(--spacing-7);
+}
+
+#why-choose-us h2 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h2-desktop);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-neutral-white);
+    letter-spacing: .02em;
+    line-height: var(--line-height-normal);
+}
+
+.values {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-4);
+    width: 100%;
+    padding: 0;
+}
+
+.value-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2);
+    width: 100%;
+    height: 100%;
+    padding: var(--spacing-4);
+    border: 1px solid var(--color-primary-100);
+    color: var(--color-neutral-white);
+}
+
+.value-card span img{
+    width: 50px;
+    height: 50px;
+}
+
+.value-card h3 {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h3-desktop);
+    font-weight: var(--font-weight-bold);
+}
+
+.value-card p {
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-normal);
+}
+
