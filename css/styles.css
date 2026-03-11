@@ -336,3 +336,87 @@ main {
     height: 500px;
     object-fit: cover;
 }
+
+/* About Us Section */
+
+#about-us {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-9) var(--spacing-7);
+}
+
+#about-us .container {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-5);
+    width: 100%;
+}
+
+#about-us .container img {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+}
+
+#about-us .texts-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-6);
+    width: 50%;
+    padding: 0;
+}
+
+#about-us .about-texts {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+    width: 100%;
+    padding: 0;
+}
+
+#about-us .about-texts .heading {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-1);
+    padding: 0;
+}
+
+.about-texts > p {
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-primary-400);
+    line-height: var(--line-height-relaxed);
+}
+
+.about-texts > p span {
+    font-weight: var(--font-weight-medium);
+    color: var(--color-primary-500);
+}
+
+.company-stats {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.company-stats .stat {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-0);
+    align-items: center;
+}
+
+.company-stats .stat span {
+    font-family: var(--font-heading);
+    font-size: var(--font-size-h1-desktop);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-primary-500);
+}
+
+.company-stats .stat p {
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-primary-400);
+}
+
