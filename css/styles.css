@@ -630,3 +630,105 @@ main {
     color: var(--color-primary-500);
 }
 
+/* Footer */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-6);
+    width: 100%;
+    padding: var(--spacing-6) 0 var(--spacing-4) 0;
+}
+
+footer .container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1440px;
+    width: 100%;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0 auto;
+}
+
+footer .company-info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-5);
+    padding: 0;
+}
+
+footer .company-info img {
+    width: 250px;
+    height: auto;
+}
+
+footer .company-info p {
+    width: 350px;
+    font-size: var(--font-size-body-xs);
+    color: var(--color-primary-400);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-8);
+    padding: 0;
+}
+
+.footer-navlinks, .footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+    padding: 0;
+}
+
+footer a {
+    text-decoration: none;
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-primary-500);
+    transition: color 0.5s ease-in-out;
+}
+
+footer a:hover {
+    color: var(--color-secondary-500);
+}
+
+.copyrights {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-3);
+    padding: 0;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.copyrights hr {
+    border: 1px solid var(--color-primary-100);
+}
+
+.copyrights div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0;
+}
+
+.copyrights div p {
+    font-size: var(--font-size-body-sm);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-neutral-500);
+}
+
+.copyrights div div {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-4);
+}
+
+.copyrights div div a {
+    font-size: var(--font-size-body-sm);
+    font-weight: var(--font-weight-normal);
+    color: var(--color-neutral-500);
+}
