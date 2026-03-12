@@ -678,7 +678,6 @@ main {
     gap: 0;
     padding: var(--spacing-9) var(--spacing-7);
     background-color: var(--color-primary-500);
-    position: relative;
 }
 
 #contact-us .container {
@@ -692,18 +691,6 @@ main {
     padding: var(--spacing-6);
     background-color: var(--color-neutral-white);
     box-shadow: var(--shadow-lg);
-    z-index: 10;
-    overflow: hidden;
-}
-
-#contact-us .container img {
-    position: absolute;
-    top: 330px;
-    left: 1000px;
-    width: 1178px;
-    height: auto;
-    opacity: .5;
-    overflow: hidden;
 }
 
 .contact-heading {
@@ -713,7 +700,6 @@ main {
     padding: 0;
     justify-content: center;
     width: 50%;
-    z-index: 10;
 }
 
 .contact-heading .heading {
@@ -1061,5 +1047,39 @@ footer a:hover {
     .value-card p {
         font-size: var(--font-size-body-sm);
     }
+
+    #contact-footer {
+        gap: var(--spacing-12);
+    }
+
+    #contact-us {
+        padding: var(--spacing-6) var(--spacing-4);
+    }
+
+    #contact-us .container {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: var(--spacing-5);
+        max-width: 100%;
+        padding: var(--spacing-4);
+    }
+
+    .contact-heading {
+        width: 100%;
+    }
+
+    .contact-heading .heading p {
+        font-size: var(--font-size-body-md);
+    }
+
+    .contact-details a {
+        font-size: var(--font-size-body-md)
+    }
+
+    #contact-us form {
+        width: 100%;
+        gap: var(--spacing-2);
+    }
+
 
 }
