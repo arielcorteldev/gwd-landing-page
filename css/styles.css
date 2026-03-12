@@ -104,6 +104,12 @@ img[loading="lazy"] {
     border: none;
 }
 
+.primary-btn-lg:active, .primary-btn-md:active, .primary-btn-sm:active {
+    background-color: var(--color-primary-500);
+    color: var(--color-neutral-white);
+    border: none;
+}
+
 .primary-btn-lg:disabled, .primary-btn-md:disabled, .primary-btn-sm:disabled {
     background-color: var(--color-neutral-200);
     color: var(--color-neutral-400) !important;
@@ -150,6 +156,11 @@ img[loading="lazy"] {
 }
 
 .secondary-btn-lg:hover, .secondary-btn-md:hover, .secondary-btn-sm:hover {
+    border: 2px solid var(--color-primary-500);
+    color: var(--color-primary-500);
+}
+
+.secondary-btn-lg:active, .secondary-btn-md:active, .secondary-btn-sm:active {
     border: 2px solid var(--color-primary-500);
     color: var(--color-primary-500);
 }
