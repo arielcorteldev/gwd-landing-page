@@ -9,10 +9,55 @@ html {
     scroll-behavior: smooth;
 }
 
+/* Offset anchor targets for fixed header */
+[id="hero"],
+[id="services"],
+[id="gallery"],
+[id="about-us"],
+[id="why-choose-us"],
+[id="contact-us"] {
+    scroll-margin-top: 5rem;
+}
+
 body {
     font-family: var(--font-body);
     background-color: var(--color-neutral-white);
-    line-height: 1.5;   
+    line-height: 1.5;
+}
+
+/* Scroll-triggered reveal animation */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-on-scroll.revealed {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-on-scroll {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .service-card:hover,
+    .value-card:hover,
+    .gallery-grid img:hover {
+        transform: none;
+    }
+}
+
+/* Lazy-loaded image fade-in */
+img[loading="lazy"] {
+    transition: opacity 0.4s ease-out;
 }
 
 /* Button Styles */
@@ -147,6 +192,7 @@ header {
     left: 0;
     width: 100%;
     z-index: 1000;
+    transition: background-color var(--duration-normal) ease-out, box-shadow var(--duration-normal) ease-out;
 }
 
 header.scrolled {
@@ -330,6 +376,77 @@ body.drawer-open {
     }
 }
 
+/* Tablet: 769px – 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .nav {
+        padding: var(--spacing-3) var(--spacing-5);
+    }
+
+    .nav-links {
+        gap: var(--spacing-4);
+    }
+
+    .nav-links a {
+        font-size: var(--font-size-body-sm);
+    }
+
+    .hero-text-container {
+        padding: 0 var(--spacing-5);
+    }
+
+    .hero-text-container h1 {
+        font-size: var(--font-size-9);
+        width: 60%;
+    }
+
+    #services,
+    #gallery,
+    #about-us {
+        padding: var(--spacing-7) var(--spacing-5);
+    }
+
+    .services-grid {
+        gap: var(--spacing-4);
+    }
+
+    .service-card img {
+        height: 320px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing-4);
+    }
+
+    .gallery-grid img {
+        height: 280px;
+    }
+
+    #about-us .container {
+        gap: var(--spacing-4);
+    }
+
+    #why-choose-us .container {
+        padding: 0 var(--spacing-5);
+    }
+
+    .values {
+        gap: var(--spacing-3);
+    }
+
+    #contact-us {
+        padding: var(--spacing-7) var(--spacing-5);
+    }
+
+    #contact-us .container {
+        padding: var(--spacing-5);
+    }
+
+    #contact-us form {
+        max-width: 100%;
+    }
+}
+
 /* Main Content */
 
 main {
@@ -432,6 +549,12 @@ main {
     height: 100%;
     background-color: var(--color-neutral-white);
     box-shadow: var(--shadow-sm);
+    transition: transform var(--duration-normal) ease-out, box-shadow var(--duration-normal) ease-out;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
 }
 
 .service-card img {
@@ -504,6 +627,11 @@ main {
     width: 100%;
     height: 500px;
     object-fit: cover;
+    transition: transform var(--duration-normal) ease-out;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.02);
 }
 
 /* About Us Section */
@@ -641,6 +769,12 @@ main {
     padding: var(--spacing-4);
     border: 1px solid var(--color-primary-100);
     color: var(--color-neutral-white);
+    transition: transform var(--duration-normal) ease-out, border-color var(--duration-normal) ease-out;
+}
+
+.value-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--color-primary-300);
 }
 
 .value-card span img{
@@ -899,12 +1033,23 @@ footer a:hover {
     }
 
     .nav {
-        padding: var(--spacing-2) var(--spacing-4);
+        padding: var(--spacing-2) var(--spacing-3);
     }
 
+    .nav .logo {
+        min-width: 0;
+        flex-shrink: 1;
+    }
+
+    .nav .logo img,
     .nav img {
-        width: 130px;
+        width: 120px;
+        max-width: 50vw;
         height: auto;
+    }
+
+    .nav-menu-btn {
+        flex-shrink: 0;
     }
 
     #hero {
@@ -1131,6 +1276,78 @@ footer a:hover {
 
     .copyrights div div {
         flex-direction: column;
+    }
+}
 
+/* Small mobile: single-column gallery, tighter spacing */
+@media (max-width: 480px) {
+    .nav {
+        padding: var(--spacing-2) var(--spacing-3);
+    }
+
+    .nav .logo img,
+    .nav img {
+        width: 100px;
+        max-width: 45vw;
+    }
+
+    #hero .hero-text-container {
+        padding: 0 var(--spacing-3);
+    }
+
+    .hero-text-container h1 {
+        font-size: var(--font-size-6);
+    }
+
+    #services,
+    #gallery,
+    #about-us {
+        padding: var(--spacing-5) var(--spacing-3);
+    }
+
+    .heading h2 {
+        font-size: var(--font-size-h4-mobile);
+    }
+
+    .service-card img {
+        height: 220px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-2);
+    }
+
+    .gallery-grid img {
+        height: 260px;
+    }
+
+    #about-us .container {
+        gap: var(--spacing-3);
+    }
+
+    .company-stats {
+        flex-direction: column;
+        gap: var(--spacing-3);
+    }
+
+    #why-choose-us .container {
+        padding: 0 var(--spacing-3);
+    }
+
+    #why-choose-us h2 {
+        font-size: var(--font-size-h4-mobile);
+    }
+
+    #contact-us {
+        padding: var(--spacing-5) var(--spacing-3);
+    }
+
+    #contact-us .container {
+        padding: var(--spacing-3);
+    }
+
+    .copyrights {
+        padding: 0 var(--spacing-3);
     }
 }
