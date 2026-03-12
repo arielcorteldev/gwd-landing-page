@@ -1033,4 +1033,33 @@ footer a:hover {
         font-size: var(--font-size-body-sm);
     }
 
+    #why-choose-us {
+        padding: var(--spacing-6) 0;
+        height: auto;
+    }
+
+    #why-choose-us .container {
+        gap: var(--spacing-2);
+        max-width: 100%;
+        padding: 0 var(--spacing-4);
+    }
+
+    #why-choose-us h2 {
+        font-size: var(--font-size-h2-mobile);
+        text-align: center;
+    }
+
+    .values {
+        flex-direction: column;
+        gap: var(--spacing-2);
+    }
+
+    .value-card h3 {
+        font-size: var(--font-size-h3-mobile);
+    }
+
+    .value-card p {
+        font-size: var(--font-size-body-sm);
+    }
+
 }
