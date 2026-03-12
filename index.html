@@ -401,28 +401,77 @@
               >
             </div>
           </div>
-          <form action="">
+          <form
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="netlify-form"
+            action="/form_thanks.html"
+          >
+            <input type="hidden" name="form-name" value="contact" />
+            <p class="sr-only">
+              <label
+                >Don’t fill this out if you’re human:
+                <input name="bot-field" />
+              </label>
+            </p>
+
             <label for="name"
               >Name
-              <input id="name" type="text" name="name" required />
+              <input
+                id="name"
+                type="text"
+                name="name"
+                autocomplete="name"
+                minlength="2"
+                required
+                aria-describedby="name-error"
+              />
+              <span class="field-error" id="name-error" aria-live="polite"></span>
             </label>
+
             <label for="email"
               >Email
-              <input id="email" type="email" name="email" required />
+              <input
+                id="email"
+                type="email"
+                name="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-error"
+              />
+              <span class="field-error" id="email-error" aria-live="polite"></span>
             </label>
+
             <label for="phone-number"
               >Number
               <input
                 id="phone-number"
-                type="number"
-                name="phone-number"
+                type="tel"
+                inputmode="tel"
+                name="phone"
+                autocomplete="tel"
+                pattern="^[0-9+()\\-\\s]{7,}$"
                 required
+                aria-describedby="phone-error"
               />
+              <span class="field-error" id="phone-error" aria-live="polite"></span>
             </label>
+
             <label for="message"
               >Project Details / Message
-              <textarea name="message" id="message"></textarea>
+              <textarea
+                name="message"
+                id="message"
+                required
+                minlength="10"
+                aria-describedby="message-error"
+              ></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
             </label>
+
+            <p class="form-status" aria-live="polite"></p>
             <button type="submit" class="primary-btn-md">Send Message</button>
           </form>
         </div>
@@ -479,13 +528,12 @@
   <script>
     const header = document.querySelector("header");
 
-    window.addEventListener("scroll", () => {
-      if (window.scrollY > window.innerHeight) {
-        header.classList.add("scrolled");
-      } else {
-        header.classList.remove("scrolled");
-      }
-    });
+    function updateHeaderScrolled() {
+      header.classList.toggle("scrolled", window.scrollY > 0);
+    }
+
+    window.addEventListener("scroll", updateHeaderScrolled, { passive: true });
+    updateHeaderScrolled();
 
     // Mobile drawer
     const menuBtn = document.getElementById("menu-btn");
@@ -565,5 +613,121 @@
     }, revealOptions);
 
     revealEls.forEach((el) => revealObserver.observe(el));
+
+    // Netlify Forms: client-side validation (keeps normal POST when valid)
+    const contactForm = document.querySelector('form[name="contact"]');
+    if (contactForm) {
+      const statusEl = contactForm.querySelector(".form-status");
+      const fields = [
+        { el: contactForm.querySelector("#name"), errorId: "name-error" },
+        { el: contactForm.querySelector("#email"), errorId: "email-error" },
+        { el: contactForm.querySelector("#phone-number"), errorId: "phone-error" },
+        { el: contactForm.querySelector("#message"), errorId: "message-error" },
+      ].filter((f) => f.el);
+
+      const getErrorEl = (id) => contactForm.querySelector(`#${CSS.escape(id)}`);
+
+      function setFieldError(input, errorId, message) {
+        const err = getErrorEl(errorId);
+        if (err) err.textContent = message || "";
+        input.setAttribute("aria-invalid", message ? "true" : "false");
+      }
+
+      function validateField(input, errorId) {
+        input.setCustomValidity("");
+        const valid = input.checkValidity();
+        setFieldError(input, errorId, valid ? "" : input.validationMessage);
+        return valid;
+      }
+
+      fields.forEach(({ el, errorId }) => {
+        el.addEventListener("blur", () => validateField(el, errorId));
+        el.addEventListener("input", () => {
+          // live-clear errors as user types
+          if (el.getAttribute("aria-invalid") === "true") validateField(el, errorId);
+          if (statusEl) statusEl.textContent = "";
+        });
+      });
+
+      contactForm.addEventListener("submit", (e) => {
+        if (statusEl) statusEl.textContent = "";
+
+        let firstInvalid = null;
+        fields.forEach(({ el, errorId }) => {
+          const ok = validateField(el, errorId);
+          if (!ok && !firstInvalid) firstInvalid = el;
+        });
+
+        if (firstInvalid) {
+          e.preventDefault();
+          if (statusEl) statusEl.textContent = "Please fix the highlighted fields before submitting.";
+          firstInvalid.focus({ preventScroll: false });
+          return;
+        }
+
+        if (statusEl) statusEl.textContent = "Sending…";
+        // allow default submit so Netlify can capture the form
+      });
+    }
+
+    // Scroll spy: highlight active section in nav (desktop + mobile drawer)
+    const spySections = ["hero", "services", "gallery", "about-us", "contact-us"]
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    const navLinks = Array.from(
+      document.querySelectorAll('.nav a[href^="#"], .drawer-nav a[href^="#"]')
+    );
+
+    function setActiveLink(activeId) {
+      navLinks.forEach((a) => {
+        const href = a.getAttribute("href");
+        const isActive = href === `#${activeId}`;
+        a.classList.toggle("active", isActive);
+        if (isActive) {
+          a.setAttribute("aria-current", "page");
+        } else {
+          a.removeAttribute("aria-current");
+        }
+      });
+    }
+
+    const spyState = new Map(); // id -> { ratio, isIntersecting }
+
+    const spyObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          spyState.set(e.target.id, {
+            ratio: e.intersectionRatio || 0,
+            isIntersecting: e.isIntersecting,
+          });
+        });
+
+        // Choose the most visible among *all* currently intersecting sections
+        let bestId = null;
+        let bestRatio = 0;
+        spySections.forEach((sec) => {
+          const s = spyState.get(sec.id);
+          if (s?.isIntersecting && s.ratio >= bestRatio) {
+            bestRatio = s.ratio;
+            bestId = sec.id;
+          }
+        });
+
+        if (bestId) setActiveLink(bestId);
+      },
+      {
+        root: null,
+        // account for fixed header; use a central band for stable switching
+        rootMargin: "-15% 0px -65% 0px",
+        threshold: [0, 0.1, 0.25, 0.5, 0.75, 1],
+      }
+    );
+
+    spySections.forEach((sec) => spyObserver.observe(sec));
+
+    // Initial state (e.g., page load mid-scroll)
+    const initialHash = window.location.hash?.replace("#", "");
+    if (initialHash) setActiveLink(initialHash);
   </script>
 </html>
