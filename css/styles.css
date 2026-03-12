@@ -893,6 +893,11 @@ footer a:hover {
 /* Mobile Styles */
 
 @media (max-width: 768px) {
+
+    main {
+        max-width: 100%;
+    }
+
     .nav {
         padding: var(--spacing-2) var(--spacing-4);
     }
@@ -1081,5 +1086,51 @@ footer a:hover {
         gap: var(--spacing-2);
     }
 
+    footer {
+        gap: var(--spacing-4);
+    }
 
+    footer .container {
+        flex-direction: column;
+        max-width: 100%;
+        justify-content: flex-start;
+        padding-left: var(--spacing-4);
+        padding-right: var(--spacing-4);
+        gap: var(--spacing-5);
+    }
+
+    footer .company-info img {
+        width: 100%;
+    }
+
+    footer .company-info p {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: var(--spacing-5);
+    }
+
+    .footer-navlinks, 
+    .footer-contact {
+        align-items: center;
+    }
+
+    .copyrights {
+        max-width: 100%;
+    }
+
+    .copyrights div {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: var(--spacing-4);
+        align-items: center;
+    }
+
+    .copyrights div div {
+        flex-direction: column;
+
+    }
 }
