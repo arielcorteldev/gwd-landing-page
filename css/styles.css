@@ -574,7 +574,7 @@ main {
 
 .heading p {
     font-size: var(--font-size-body-lg);
-    font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-normal);
     color: var(--color-primary-300);
 }
 
@@ -672,6 +672,7 @@ main {
     height: 500px;
     object-fit: cover;
     transition: transform var(--duration-normal) ease-out;
+    box-shadow: var(--shadow-sm);
 }
 
 .gallery-grid img:hover {
@@ -697,6 +698,7 @@ main {
     width: 50%;
     height: auto;
     object-fit: cover;
+    box-shadow: var(--shadow-sm);
 }
 
 #about-us .texts-container {
@@ -894,20 +896,33 @@ main {
 .contact-details {
     display: flex;
     flex-direction: column;
-    gap: var(--spacing-2);
+    gap: var(--spacing-5);
     padding: 0;
+}
+
+.contact-details span {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-1);
+    align-items: center;
+}
+
+.contact-details svg {
+    color: var(--color-secondary-300);
+    width: 30px;
+    height: 30px;
 }
 
 .contact-details a {
     text-decoration: none;
     font-size: var(--font-size-body-lg);
-    font-weight: var(--font-weight-medium);
-    color: var(--color-secondary-600);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-primary-500);
     transition: color 0.2s ease-out;;
 }
 
 .contact-details a:hover {
-    color: var(--color-primary-500);
+    color: var(--color-secondary-500);
 }
 
 #contact-us form {
@@ -977,6 +992,7 @@ main {
 #contact-us form button {
     border: none;
     width: fit-content;
+    padding: var(--spacing-2) var(--spacing-5);
 }
 
 #contact-us form button:hover {
