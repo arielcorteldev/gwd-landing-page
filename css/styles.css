@@ -77,12 +77,12 @@ img[loading="lazy"] {
 
 .primary-btn-sm {
     background-color: var(--color-secondary-500);
-    color: var(--color-neutral-white) !important;
+    color: var(--color-neutral-900);
     padding: var(--spacing-0) var(--spacing-2);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-xs);
     cursor: pointer;
-    transition: background-color 0.2s ease-out;
+    transition: all 0.2s ease-out;
     text-decoration: none;
     text-align: center;
     box-shadow: var(--shadow-sm);
@@ -90,12 +90,12 @@ img[loading="lazy"] {
 
 .primary-btn-md {
     background-color: var(--color-secondary-500);
-    color: var(--color-neutral-white) !important;
+    color: var(--color-neutral-900);
     padding: var(--spacing-1) var(--spacing-4);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
     cursor: pointer;
-    transition: background-color 0.2s ease-out;
+    transition: all 0.2s ease-out;
     text-decoration: none;
     text-align: center;
     box-shadow: var(--shadow-sm)
@@ -103,12 +103,12 @@ img[loading="lazy"] {
 
 .primary-btn-lg {
     background-color: var(--color-secondary-500);
-    color: var(--color-neutral-white) !important;
+    color: var(--color-neutral-900);
     padding: var(--spacing-2) var(--spacing-5);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-lg);
     cursor: pointer;
-    transition: background-color 0.2s ease-out;
+    transition: all 0.2s ease-out;
     text-decoration: none;
     text-align: center;
     box-shadow: var(--shadow-sm)
@@ -129,48 +129,48 @@ img[loading="lazy"] {
 
 .primary-btn-lg:disabled, .primary-btn-md:disabled, .primary-btn-sm:disabled {
     background-color: var(--color-neutral-200);
-    color: var(--color-neutral-400) !important;
+    color: var(--color-neutral-400);
     cursor: not-allowed;
 }
 
 .secondary-btn-sm {
     background-color: transparent;
-    color: var(--color-neutral-white);
+    color: var(--color-primary-700);
     padding: var(--spacing-0) var(--spacing-2);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-xs);
     cursor: pointer;
     transition: background-color 0.2s ease-out, color 0.2s ease-out;
     text-decoration: none;
-    border: 2px solid var(--color-neutral-white);
+    border: 2px solid var(--color-primary-700);
     text-align: center;
     box-shadow: var(--shadow-sm)
 }
 
 .secondary-btn-md {
     background-color: transparent;
-    color: var(--color-neutral-white);
+    color: var(--color-primary-700);
     padding: var(--spacing-1) var(--spacing-4);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
     cursor: pointer;
     transition: background-color 0.2s ease-out, color 0.2s ease-out;
     text-decoration: none;
-    border: 2px solid var(--color-neutral-white);
+    border: 2px solid var(--color-primary-700);
     text-align: center;
     box-shadow: var(--shadow-sm)
 }
 
 .secondary-btn-lg {
     background-color: transparent;
-    color: var(--color-neutral-white);
+    color: var(--color-primary-700);
     padding: var(--spacing-2) var(--spacing-5);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-lg);
     cursor: pointer;
     transition: background-color 0.2s ease-out, color 0.2s ease-out;
     text-decoration: none;
-    border: 2px solid var(--color-neutral-white);
+    border: 2px solid var(--color-primary-700);
     text-align: center;
     box-shadow: var(--shadow-sm)
 }
@@ -256,22 +256,22 @@ header.scrolled {
     align-items: center;
 }
 
-.nav-links a {
+.nav-links a:not(.primary-btn-md) {
     text-decoration: none;
-    color: var(--color-primary-500);
+    color: var(--color-neutral-600);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
     transition: color 0.2s ease-out;
 }
 
-.nav-links a:hover {
-    color: var(--color-secondary-500);
+.nav-links a:not(.primary-btn-md):hover {
+    color: var(--color-primary-500);
 }
 
 /* Active nav link (scroll spy) */
-.nav-links a.active,
+.nav-links a.active:not(.primary-btn-md),
 .drawer-nav a.active {
-    color: var(--color-secondary-500);
+    color: var(--color-primary-500);
 }
 
 .nav-links a.active {
@@ -285,7 +285,7 @@ header.scrolled {
     bottom: -6px;
     width: 100%;
     height: 2px;
-    background-color: var(--color-secondary-500);
+    background-color: var(--color-primary-500);
 }
 
 /* Mobile menu button (visible on mobile, hidden on desktop) */
@@ -296,7 +296,7 @@ header.scrolled {
     font-family: var(--font-body);
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-500);
+    color: var(--color-primary-700);
     cursor: pointer;
     padding: var(--spacing-1) var(--spacing-2);
 }
@@ -351,7 +351,7 @@ header.scrolled {
     font-family: var(--font-body);
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-500);
+    color: var(--color-primary-700);
     cursor: pointer;
     padding: var(--spacing-2);
     margin: 0 calc(-1 * var(--spacing-2)) 0 0;
@@ -369,20 +369,20 @@ header.scrolled {
     font-family: var(--font-body);
     font-size: var(--font-size-4);
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-500);
+    color: var(--color-primary-700);
     text-decoration: none;
     transition: color 0.2s ease-out;
 }
 
 .drawer-link:hover {
-    color: var(--color-secondary-500);
+    color: var(--color-primary-500);
 }
 
 .drawer-cta {
     display: inline-block;
     width: fit-content;
     background-color: var(--color-secondary-500);
-    color: var(--color-neutral-white) !important;
+    color: var(--color-primary-700) !important;
     padding: var(--spacing-2) var(--spacing-5);
     font-family: var(--font-body);
     font-size: var(--font-size-body-lg);
@@ -394,6 +394,7 @@ header.scrolled {
 
 .drawer-cta:hover {
     background-color: var(--color-primary-500);
+    color: var(--color-neutral-white);
 }
 
 .drawer-branding {
@@ -511,7 +512,8 @@ main {
 #hero {
     height: 100vh;
     width: 100%;
-    background: linear-gradient(0deg, rgba(15, 23, 43, 0.20)), url("../assets/images/hero-img.jpg");
+    background: linear-gradient(0deg, rgba(15, 23, 43, 0.15)), url("../assets/images/hero-img.jpg");
+    /* background: url("../assets/images/hero-img.jpg"); */
     background-size: cover;
     background-position: center;
     padding: var(--spacing-9) 0;
@@ -533,19 +535,19 @@ main {
 .hero-text-container h1 {
     font-family: var(--font-heading);
     font-size: var(--font-size-h1-desktop);
-    color: var(--color-neutral-white);
+    color: var(--color-primary-500);
     letter-spacing: 0.02em;
     line-height: var(--line-height-tight);
     width: 50%;
-    text-shadow: var(--shadow-lg);
+    /* text-shadow: var(--shadow-sm); */
 }
 
 .hero-text-container p {
     font-size: var(--font-size-body-lg);
     font-weight: var(--font-weight-medium);
-    color: var(--color-neutral-white);
+    color: var(--color-primary-700);
     max-width: 450px;
-    text-shadow: var(--shadow-md);
+    /* text-shadow: var(--shadow-xs); */
 }
 
 .btn-container {
@@ -583,7 +585,7 @@ main {
 .heading p {
     font-size: var(--font-size-body-lg);
     font-weight: var(--font-weight-normal);
-    color: var(--color-primary-300);
+    color: var(--color-primary-400);
 }
 
 .services-grid {
@@ -741,7 +743,7 @@ main {
 }
 
 .about-texts > p span {
-    font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-semibold);
     color: var(--color-primary-500);
 }
 
@@ -917,21 +919,23 @@ main {
 }
 
 .contact-details svg {
-    color: var(--color-secondary-300);
+    color: var(--color-neutral-300);
     width: 30px;
     height: 30px;
+    transition: color 0.2s ease-out;
 }
 
 .contact-details a {
     text-decoration: none;
     font-size: var(--font-size-body-lg);
-    font-weight: var(--font-weight-medium);
-    color: var(--color-primary-500);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-neutral-700);
     transition: color 0.2s ease-out;;
 }
 
-.contact-details a:hover {
-    color: var(--color-secondary-500);
+.contact-details span:hover a,
+.contact-details span:hover svg {
+    color: var(--color-primary-500);
 }
 
 #contact-us form {
@@ -949,7 +953,7 @@ main {
 
 #contact-us form label {
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-500);
+    color: var(--color-neutral-700);
     padding-bottom: var(--spacing-0);
 }
 
@@ -1005,7 +1009,7 @@ main {
 }
 
 #contact-us form button:hover {
-    color: var(--color-primary-500);
+    color: var(--color-neutral-white);
 }
 
 /* Footer */
@@ -1065,11 +1069,11 @@ footer a {
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-medium);
     color: var(--color-neutral-600);
-    transition: color 0.5s ease-in-out;
+    transition: color 0.2s ease-in-out;
 }
 
 footer a:hover {
-    color: var(--color-secondary-500);
+    color: var(--color-primary-500);
 }
 
 .copyrights {
