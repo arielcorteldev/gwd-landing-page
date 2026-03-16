@@ -76,8 +76,8 @@ img[loading="lazy"] {
 /* Button Styles */
 
 .primary-btn-sm {
-    background-color: var(--color-secondary-500);
-    color: var(--color-neutral-900);
+    background-color: var(--color-primary-500);
+    color: var(--color-neutral-50);
     padding: var(--spacing-0) var(--spacing-2);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-xs);
@@ -89,8 +89,8 @@ img[loading="lazy"] {
 }
 
 .primary-btn-md {
-    background-color: var(--color-secondary-500);
-    color: var(--color-neutral-900);
+    background-color: var(--color-primary-500);
+    color: var(--color-neutral-50);
     padding: var(--spacing-1) var(--spacing-4);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
@@ -102,8 +102,8 @@ img[loading="lazy"] {
 }
 
 .primary-btn-lg {
-    background-color: var(--color-secondary-500);
-    color: var(--color-neutral-900);
+    background-color: var(--color-primary-500);
+    color: var(--color-neutral-50);
     padding: var(--spacing-2) var(--spacing-5);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-lg);
@@ -115,82 +115,65 @@ img[loading="lazy"] {
 }
 
 .primary-btn-lg:hover, .primary-btn-md:hover, .primary-btn-sm:hover {
-    background-color: var(--color-primary-500);
-    color: var(--color-neutral-white);
-    border: none;
+    background-color: var(--color-primary-700);
 }
 
 .primary-btn-lg:active, .primary-btn-md:active, .primary-btn-sm:active {
-    background-color: var(--color-primary-500);
-    color: var(--color-neutral-white);
-    border: none;
+    background-color: var(--color-primary-700);
     box-shadow: var(--shadow-xs)
 }
 
-.primary-btn-lg:disabled, .primary-btn-md:disabled, .primary-btn-sm:disabled {
-    background-color: var(--color-neutral-200);
-    color: var(--color-neutral-400);
-    cursor: not-allowed;
-}
-
 .secondary-btn-sm {
-    background-color: transparent;
-    color: var(--color-primary-700);
+    background-color: var(--color-primary-100);
+    color: var(--color-primary-500);
     padding: var(--spacing-0) var(--spacing-2);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-xs);
     cursor: pointer;
     transition: background-color 0.2s ease-out, color 0.2s ease-out;
     text-decoration: none;
-    border: 2px solid var(--color-primary-700);
+    /* border: 2px solid var(--color-primary-500); */
     text-align: center;
     box-shadow: var(--shadow-sm)
 }
 
 .secondary-btn-md {
-    background-color: transparent;
-    color: var(--color-primary-700);
+    background-color: var(--color-primary-100);
+    color: var(--color-primary-500);
     padding: var(--spacing-1) var(--spacing-4);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
     cursor: pointer;
     transition: background-color 0.2s ease-out, color 0.2s ease-out;
     text-decoration: none;
-    border: 2px solid var(--color-primary-700);
+    /* border: 2px solid var(--color-primary-500); */
     text-align: center;
     box-shadow: var(--shadow-sm)
 }
 
 .secondary-btn-lg {
-    background-color: transparent;
-    color: var(--color-primary-700);
+    background-color: var(--color-primary-100);
+    color: var(--color-primary-500);
     padding: var(--spacing-2) var(--spacing-5);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body-lg);
     cursor: pointer;
     transition: background-color 0.2s ease-out, color 0.2s ease-out;
     text-decoration: none;
-    border: 2px solid var(--color-primary-700);
+    /* border: 2px solid var(--color-primary-500); */
     text-align: center;
     box-shadow: var(--shadow-sm)
 }
 
 .secondary-btn-lg:hover, .secondary-btn-md:hover, .secondary-btn-sm:hover {
-    border: 2px solid var(--color-primary-500);
-    color: var(--color-primary-500);
+    /* border: 2px solid var(--color-primary-500); */
+    background-color: var(--color-primary-200);
 }
 
 .secondary-btn-lg:active, .secondary-btn-md:active, .secondary-btn-sm:active {
-    border: 2px solid var(--color-primary-500);
-    color: var(--color-primary-500);
+     /* border: 2px solid var(--color-primary-500); */
+    background-color: var(--color-primary-200);
     box-shadow: var(--shadow-xs)
-}
-
-.secondary-btn-lg:disabled, .secondary-btn-md:disabled, .secondary-btn-sm:disabled {
-    background-color: transparent;
-    color: var(--color-neutral-400);
-    border: 2px solid var(--color-neutral-400);
-    cursor: not-allowed;
 }
 
 /* On screens < 768px, buttons and button-like links use the next size down (lg→md, md→sm; sm unchanged) */
@@ -258,7 +241,7 @@ header.scrolled {
 
 .nav-links a:not(.primary-btn-md) {
     text-decoration: none;
-    color: var(--color-neutral-600);
+    color: var(--color-primary-300);
     font-weight: var(--font-weight-medium);
     font-size: var(--font-size-body);
     transition: color 0.2s ease-out;
@@ -296,7 +279,7 @@ header.scrolled {
     font-family: var(--font-body);
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-700);
+    color: var(--color-primary-500);
     cursor: pointer;
     padding: var(--spacing-1) var(--spacing-2);
 }
@@ -351,7 +334,7 @@ header.scrolled {
     font-family: var(--font-body);
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-700);
+    color: var(--color-primary-500);
     cursor: pointer;
     padding: var(--spacing-2);
     margin: 0 calc(-1 * var(--spacing-2)) 0 0;
@@ -360,6 +343,7 @@ header.scrolled {
 .drawer-nav {
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: var(--spacing-6);
     margin-top: var(--spacing-8);
     flex: 0 0 auto;
@@ -369,32 +353,30 @@ header.scrolled {
     font-family: var(--font-body);
     font-size: var(--font-size-4);
     font-weight: var(--font-weight-medium);
-    color: var(--color-primary-700);
+    color: var(--color-neutral-600);
     text-decoration: none;
     transition: color 0.2s ease-out;
 }
 
-.drawer-link:hover {
+.drawer-link:active {
     color: var(--color-primary-500);
 }
 
 .drawer-cta {
     display: inline-block;
     width: fit-content;
-    background-color: var(--color-secondary-500);
-    color: var(--color-primary-700) !important;
+    background-color: var(--color-primary-500);
+    color: var(--color-neutral-50) !important;
     padding: var(--spacing-2) var(--spacing-5);
     font-family: var(--font-body);
     font-size: var(--font-size-body-lg);
     font-weight: var(--font-weight-medium);
     text-decoration: none;
-    border-radius: var(--radius-sm);
     transition: background-color 0.2s ease-out;
 }
 
-.drawer-cta:hover {
-    background-color: var(--color-primary-500);
-    color: var(--color-neutral-white);
+.drawer-cta:active {
+    background-color: var(--color-primary-700);
 }
 
 .drawer-branding {
@@ -527,7 +509,7 @@ main {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-5);
-    padding: 0 var(--spacing-7);
+    padding: var(--spacing-5);
     max-width: 1440px;
     width: 100%;
 }
@@ -535,19 +517,19 @@ main {
 .hero-text-container h1 {
     font-family: var(--font-heading);
     font-size: var(--font-size-h1-desktop);
-    color: var(--color-primary-500);
+    color: var(--color-neutral-100);
     letter-spacing: 0.02em;
     line-height: var(--line-height-tight);
     width: 50%;
-    /* text-shadow: var(--shadow-sm); */
+    text-shadow: var(--shadow-sm);
 }
 
 .hero-text-container p {
     font-size: var(--font-size-body-lg);
-    font-weight: var(--font-weight-medium);
-    color: var(--color-primary-700);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-neutral-100);
     max-width: 450px;
-    /* text-shadow: var(--shadow-xs); */
+    text-shadow: var(--shadow-xs);
 }
 
 .btn-container {
@@ -585,7 +567,7 @@ main {
 .heading p {
     font-size: var(--font-size-body-lg);
     font-weight: var(--font-weight-normal);
-    color: var(--color-primary-400);
+    color: var(--color-primary-300);
 }
 
 .services-grid {
@@ -636,7 +618,7 @@ main {
 .service-card p {
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-normal);
-    color: var(--color-primary-400);
+    color: var(--color-neutral-500);
     line-height: var(--line-height-relaxed);
 }
 
@@ -738,7 +720,7 @@ main {
 .about-texts > p {
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-normal);
-    color: var(--color-primary-400);
+    color: var(--color-neutral-500);
     line-height: var(--line-height-relaxed);
 }
 
@@ -901,7 +883,7 @@ main {
 .contact-heading .heading p {
     font-size: var(--font-size-body-lg);
     font-weight: var(--font-weight-normal);
-    color: var(--color-primary-400);
+    color: var(--color-primary-300);
 }
 
 .contact-details {
@@ -919,7 +901,7 @@ main {
 }
 
 .contact-details svg {
-    color: var(--color-neutral-300);
+    color: var(--color-primary-200);
     width: 30px;
     height: 30px;
     transition: color 0.2s ease-out;
@@ -929,13 +911,13 @@ main {
     text-decoration: none;
     font-size: var(--font-size-body-lg);
     font-weight: var(--font-weight-semibold);
-    color: var(--color-neutral-700);
+    color: var(--color-primary-400);
     transition: color 0.2s ease-out;;
 }
 
 .contact-details span:hover a,
 .contact-details span:hover svg {
-    color: var(--color-primary-500);
+    color: var(--color-primary-700);
 }
 
 #contact-us form {
@@ -953,7 +935,7 @@ main {
 
 #contact-us form label {
     font-weight: var(--font-weight-medium);
-    color: var(--color-neutral-700);
+    color: var(--color-neutral-500);
     padding-bottom: var(--spacing-0);
 }
 
@@ -1068,7 +1050,7 @@ footer a {
     text-decoration: none;
     font-size: var(--font-size-body);
     font-weight: var(--font-weight-medium);
-    color: var(--color-neutral-600);
+    color: var(--color-neutral-400);
     transition: color 0.2s ease-in-out;
 }
 
@@ -1100,7 +1082,7 @@ footer a:hover {
 .copyrights div p {
     font-size: var(--font-size-body-sm);
     font-weight: var(--font-weight-normal);
-    color: var(--color-neutral-500);
+    color: var(--color-neutral-300);
 }
 
 .copyrights div div {
@@ -1112,7 +1094,7 @@ footer a:hover {
 .copyrights div div a {
     font-size: var(--font-size-body-sm);
     font-weight: var(--font-weight-normal);
-    color: var(--color-neutral-500);
+    color: var(--color-neutral-300);
 }
 
 
